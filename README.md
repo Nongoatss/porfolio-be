@@ -14,3 +14,5 @@ A portfolio built with Go (Gin), featuring a dynamic timeline, GitHub stats, rat
 2. Create `portfolio` database in PostgreSQL.
 3. Update `.env` with your DB credentials.
 4. `go run cmd/api/main.go`
+
+Have readme.md in backend folder
