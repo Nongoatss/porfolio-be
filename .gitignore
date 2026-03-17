@@ -1,0 +1,12 @@
+node_modules/
+.env
+.DS_Store
+dist/
+dist-ssr/
+*.local
+backend/tmp/
+
+# AI Agent Configuration
+.agents/
+.agent/
+skills-lock.json
